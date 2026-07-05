@@ -30,48 +30,48 @@
 
 <br/>
 
-## 🧾 Professional Profile
+##  Professional Profile
 
 > Full Stack Developer and Machine Learning and Deep Learning Practitioner passionate about engineering data-driven solutions. Experienced in developing scalable web applications using the Python-React-FastAPI stack and structuring databases with MongoDB. Specialized in integrating predictive models, building robust APIs, and creating seamless user experiences. Focused on translating analytical insights into reliable, production-ready software systems.
 
-### ⚡ Highlights
-- 🎓 **Education:** B.Tech in Artificial Intelligence & Data Science at Kongu Engineering College (CGPA: 8.66)
-- 🧠 **Focus Areas:** Full Stack Engineering · Machine Learning Pipelines & Deep Learning Models · Backend System Design
-- 🛠️ **Primary Stack:** Python · React · FastAPI · MongoDB · PyTorch
-- 📍 **Location:** Tamil Nadu, India
+###  Highlights
+-  **Education:** B.Tech in Artificial Intelligence & Data Science at Kongu Engineering College (CGPA: 8.66)
+-  **Focus Areas:** Full Stack Engineering · Machine Learning Pipelines & Deep Learning Models · Backend System Design
+-  **Primary Stack:** Python · React · FastAPI · MongoDB · PyTorch
+-  **Location:** Tamil Nadu, India
 
 ---
 
-## 🛠️ Tech Arsenal
+##  Tech Arsenal
 
-### 💻 Programming Languages
+###  Programming Languages
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,java,c" alt="Programming Languages" />
 </p>
 
-### 🌐 Web & Frontend
+###  Web & Frontend
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,tailwind,html,css" alt="Web & Frontend" />
 </p>
 
-### ⚙️ Backend, Frameworks & Databases
+###  Backend, Frameworks & Databases
 <p align="left">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,mongodb,supabase,postgres,mysql" alt="Backend, Frameworks & Databases" />
 </p>
 
-### 🧠 Data Science & Deep Learning
+###  Data Science & Deep Learning
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="Data Science & Deep Learning" />
 </p>
 
-### 🔧 Tooling & Platforms
+###  Tooling & Platforms
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" alt="Tooling & Platforms" />
 </p>
 
 ---
 
-💼 Featured Projects
+Featured Projects
 
 <table>
 <thead>
@@ -84,7 +84,7 @@
 </thead>
 <tbody>
 <tr>
-<td align="center"><b>🛍️ Retail Sales<br/>Forecasting System</b></td>
+<td align="center"><b> Retail Sales<br/>Forecasting System</b></td>
 <td>
 - Ensemble of XGBoost, LightGBM, RF, SVR, KNN<br/>
 - Lag & rolling features for demand signal capture<br/>
@@ -94,7 +94,7 @@
 <td align="center"><a href="https://github.com/Vasanthakumaran11/Sales_Prediction"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
 </tr>
 <tr>
-<td align="center"><b>🎯 CurveUrCareer<br/>Growth Ecosystem</b></td>
+<td align="center"><b> CurveUrCareer<br/></b></td>
 <td>
 - Behavioral assessments mapping student skills & interests<br/>
 - Dynamic skill-gap analysis with personalized roadmaps<br/>
@@ -104,7 +104,7 @@
 <td align="center"><a href="https://github.com/Vasanthakumaran11/CurveUrCareer"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
 </tr>
 <tr>
-<td align="center"><b>⭐ REVU<br/>Review Platform</b></td>
+<td align="center"><b> REVU<br/></b></td>
 <td>
 - Async FastAPI backend with MongoDB document store<br/>
 - JWT auth, dynamic search & cart in React UI<br/>
@@ -114,7 +114,7 @@
 <td align="center"><a href="https://github.com/Vasanthakumaran11/PRS1"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
 </tr>
 <tr>
-<td align="center"><b>🩺 Medico AI<br/>Clinical Decision Support</b></td>
+<td align="center"><b>🩺 Medico AI<br/></b></td>
 <td>
 - DenseNet121 classifies chest X-rays via Focal Loss<br/>
 - Dual Grad-CAM heatmaps for visual clinical evidence<br/>
@@ -124,7 +124,7 @@
 <td align="center"><a href="https://github.com/Vasanthakumaran11/Disease-Diagnosis"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
 </tr>
 <tr>
-<td align="center"><b>🌐 Crivo Tech<br/>Website</b></td>
+<td align="center"><b>🌐 Crivo Tech<br/></b></td>
 <td>
 - Production-grade corporate site for Crivo Tech<br/>
 - Component-driven React architecture with Tailwind CSS<br/>
@@ -138,13 +138,13 @@
 <br/>
 
 
-## 📈 Contribution Activity
+##  Contribution Activity
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vasanthakumaran11&custom_title=Vasantha%20Kumar%20A%27s%20Contribution%20Graph&bg_color=0d1117&color=c9d1d9&line=8a2be2&point=00F2FE&area=true&hide_border=true" width="100%" alt="Vasanthakumaran11's Contribution Activity" />
 </div>
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Vasanthakumaran11&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00F2FE&icon_color=8a2be2&text_color=c9d1d9" width="49%" alt="GitHub Stats" />
@@ -157,22 +157,22 @@
 
 
 
-## 🎓 Education & Credentials
+##  Education & Credentials
 
 - **Kongu Engineering College, Tamil Nadu**
   *B.Tech in Artificial Intelligence & Data Science* | **CGPA: 8.66** | *2024 – 2028*
 - **Equitas Matriculation Higher Secondary School, Tamil Nadu**
   *Higher Secondary Certificate (HSC)* | **Score: 93.6%** | *Graduated 2024*
 
-## 📜 Certifications
+##  Certifications
 
-- 🎓 **Java Programming** — *Infosys Springboard*
-- 📊 **Data Preprocessing and Visualization** — *NASSCOM*
+-  **Java Programming** — *Infosys Springboard*
+-  **Data Preprocessing and Visualization** — *NASSCOM*
 
 ---
 
 <div align="center">
-  <h3>📬 Let's Connect & Collaborate</h3>
+  <h3> Let's Connect & Collaborate</h3>
   
   <a href="https://linkedin.com/in/vasanthakumaran11" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
