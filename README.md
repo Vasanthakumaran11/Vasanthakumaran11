@@ -71,31 +71,72 @@
 
 ---
 
-## 💼 Featured Engineering & ML Projects
+💼 Featured Projects
 
-### 🛍️ Retail Sales Forecasting & Inventory Optimization System
-*A high-accuracy forecasting system integrated with a prescriptive decision-intelligence layer.*
-- **Core Architecture:** Engineered statistical lag features and rolling averages to capture demand fluctuations. Constructed a multi-algorithm regression ensemble (XGBoost, LightGBM, Random Forest, KNN, SVR) for robust predictions.
-- **Prescriptive Analytics:** Connected forecasting predictions to operations logic, automating optimal order quantity (EOQ) and safety stock recommendations to minimize carrying costs and mitigate stockouts.
-- **Tech Stack:** `Python` · `Scikit-learn` · `Ensemble Methods` · `Feature Engineering`
+<table>
+<thead>
+<tr>
+<th align="center">Project</th>
+<th align="left">Highlights</th>
+<th align="left">Tech Stack</th>
+<th align="center">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><b>🛍️ Retail Sales<br/>Forecasting System</b></td>
+<td>
+- Ensemble of XGBoost, LightGBM, RF, SVR, KNN<br/>
+- Lag & rolling features for demand signal capture<br/>
+- Prescriptive EOQ & safety stock automation layer
+</td>
+<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/XGBoost-EC4E20?style=flat-square&logoColor=white"/></td>
+<td align="center"><a href="https://github.com/Vasanthakumaran11/Sales_Prediction"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+</tr>
+<tr>
+<td align="center"><b>🎯 CurveUrCareer<br/>Growth Ecosystem</b></td>
+<td>
+- Behavioral assessments mapping student skills & interests<br/>
+- Dynamic skill-gap analysis with personalized roadmaps<br/>
+- Supabase real-time backend for user identity & history
+</td>
+<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/></td>
+<td align="center"><a href="https://github.com/Vasanthakumaran11/CurveUrCareer"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+</tr>
+<tr>
+<td align="center"><b>⭐ REVU<br/>Review Platform</b></td>
+<td>
+- Async FastAPI backend with MongoDB document store<br/>
+- JWT auth, dynamic search & cart in React UI<br/>
+- Rating-based recommendation & cross-platform decision engine
+</td>
+<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/></td>
+<td align="center"><a href="https://github.com/Vasanthakumaran11/PRS1"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+</tr>
+<tr>
+<td align="center"><b>🩺 Medico AI<br/>Clinical Decision Support</b></td>
+<td>
+- DenseNet121 classifies chest X-rays via Focal Loss<br/>
+- Dual Grad-CAM heatmaps for visual clinical evidence<br/>
+- Spatial engine drives automated triage & PDF reports
+</td>
+<td><img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/></td>
+<td align="center"><a href="https://github.com/Vasanthakumaran11/Disease-Diagnosis"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a></td>
+</tr>
+<tr>
+<td align="center"><b>🌐 Crivo Tech<br/>Website</b></td>
+<td>
+- Production-grade corporate site for Crivo Tech<br/>
+- Component-driven React architecture with Tailwind CSS<br/>
+- Fully responsive with optimized performance & branding
+</td>
+<td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/></td>
+<td align="center"><a href="https://crivo.in"><img src="https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white"/></a></td>
+</tr>
+</tbody>
+</table>
+<br/>
 
----
-
-### 🎯 CurveUrCareer — Dynamic Growth Ecosystem
-*An automated cognitive assessment and academic navigation platform mapping student growth pathways.*
-- **Platform Engineering:** Designed assessments evaluating student behaviors and academic skills. Built a parser analyzing capabilities and identifying skill gaps to produce dynamic learning roadmaps.
-- **Data Stack:** Configured Supabase as a real-time data backplane handling relational mapping, user identities, and history states.
-- **Tech Stack:** `React` · `Node.js` · `Express` · `Supabase` · `PostgreSQL`
-
----
-
-### ⭐ REVU — Product Review Comparison Platform
-*A full-stack aggregator displaying product ratings and reviews with comparative cross-platform analysis.*
-- **System Design:** Engineered an asynchronous REST backend using FastAPI and structured review schemas inside a flexible MongoDB document store.
-- **Features & UX:** Implemented JWT user verification. Crafted a React interface with dynamic search indexes and rating-based recommendation logic.
-- **Tech Stack:** `React` · `FastAPI` · `MongoDB` · `JWT`
-
----
 
 ## 📈 Contribution Activity
 
